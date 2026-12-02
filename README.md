@@ -100,6 +100,10 @@ The settlements layer is also not clipped to the LGA: 21 of 1,536 settlements si
 
 - Computed NDVI for Ibadan South West and summarised it.
 
+## Week 13
+
+- Batch processing. my_batch.py clips every layer in a folder to Ibadan South West and logs each run.
+
 ## Progress
 
 - [x] Week 1, project brief with a source link for every dataset

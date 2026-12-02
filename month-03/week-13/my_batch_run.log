@@ -1,0 +1,10 @@
+2026-12-02 21:58:10,488  INFO  Clipped major_roads_ibadan_southwest.gpkg: 58 of 58 features kept
+2026-12-02 21:58:11,408  INFO  Clipped roads_ibadan_southwest.gpkg: 1859 of 1859 features kept
+2026-12-02 21:58:12,101  INFO  Clipped roads_utm31.gpkg: 1859 of 2762 features kept
+2026-12-02 21:58:12,251  ERROR  Failed on settlements_distance_summary.gpkg: 'DataFrame' object has no attribute 'crs'
+2026-12-02 21:58:12,399  INFO  Finished 4 files in 3.8 seconds
+2026-12-02 21:59:19,366  INFO  Skipping major_roads_ibadan_southwest.gpkg: output already exists
+2026-12-02 21:59:19,367  INFO  Skipping roads_ibadan_southwest.gpkg: output already exists
+2026-12-02 21:59:19,368  INFO  Skipping roads_utm31.gpkg: output already exists
+2026-12-02 21:59:19,396  ERROR  Failed on settlements_distance_summary.gpkg: 'DataFrame' object has no attribute 'crs'
+2026-12-02 21:59:19,571  INFO  Finished 4 files in 0.4 seconds
