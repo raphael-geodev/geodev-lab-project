@@ -104,6 +104,10 @@ The settlements layer is also not clipped to the LGA: 21 of 1,536 settlements si
 
 - Batch processing. my_batch.py clips every layer in a folder to Ibadan South West and logs each run.
 
+## Week 14
+
+-Pipeline. One command builds area, road distance, reach, NDVI and join indicators for Ibadan South-West settlements.
+
 ## Progress
 
 - [x] Week 1, project brief with a source link for every dataset
@@ -118,6 +122,8 @@ The settlements layer is also not clipped to the LGA: 21 of 1,536 settlements si
 - [x] Week 10, explored geopandas
 - [x] Week 11, reprojection and spatial operations
 - [x] Week 12, Raster with Rasterio
+- [x] Week 13, Batch Processing 
+- [x] Week 14, Pipeline
 
 ---
 

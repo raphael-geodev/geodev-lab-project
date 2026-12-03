@@ -1,0 +1,8 @@
+2026-12-03 15:36:09,173  INFO  Loaded 1536 settlements, 58 road features, 1536 table rows
+2026-12-03 15:36:09,231  INFO  Reprojected everything to EPSG:32631
+2026-12-03 15:36:12,819  INFO  Analysis complete
+2026-12-03 15:36:12,820  INFO  Check passed: every settlement has a valid road distance
+2026-12-03 15:36:12,821  INFO  Check passed: every percentage is between 0 and 100
+2026-12-03 15:36:12,821  INFO  Check passed: every NDVI value is between -1 and 1
+2026-12-03 15:36:13,864  INFO  Wrote outputs to month-03\week-14\outputs
+2026-12-03 15:36:13,865  INFO  Pipeline finished in 5.1 seconds
