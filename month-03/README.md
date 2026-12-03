@@ -28,10 +28,10 @@ Delete `month-03/week-14/outputs` and run again to get the same files back.
 
 | File | Source | Notes |
 |---|---|---|
-| [settlements file, layer] | [GRID3] | 1,536 settlement polygons |
-| [roads file, layer] | [OSM ] | [which road classes it contains] |
-| data/raw/settlements_ibadan_southwest.csv | [GRID3] | 1,536 rows; block area and perimeter |
-| data/processed/my_ndvi.tif | Landsat 9 scene, [5]% | NDVI from bands 4 and 5; not committed |
+| `processed/settlements_ibadan_southwest.gpkg`, settlements_ibadan_southwest | GRID3 | 1,536 settlement polygons |
+| `processed/major_roads_ibadan_southwest.gpkg`, major_roads_ibadan_southwest | OSM | [which road classes it contains] |
+| data/raw/settlements_ibadan_southwest.csv | GRID3 | 1,536 rows; block area and perimeter |
+| data/processed/my_ndvi.tif | Landsat 9 scene, 5% | NDVI from bands 4 and 5; not committed |
 
 ## Outputs
 
