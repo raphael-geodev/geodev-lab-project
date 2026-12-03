@@ -52,7 +52,6 @@ Delete `month-03/week-14/outputs` and run again to get the same files back.
 - The roads layer contains [road classes], so "nearest road" means nearest of those. A different layer would change the result.
 - NDVI comes from one dry-season Landsat scene with no cloud masking, so cloud or shadow lowers NDVI in places. The difference between remote and other settlements is an association, not a cause.
 - The pipeline has no point layer and no elevation data, since I did not download a DEM tile.
-- [The settlements layer is not clipped to Ibadan South West, so a few settlements near the boundary fall in neighbouring LGAs. Delete this line if you clipped.]
 
 ## Weekly work
 
